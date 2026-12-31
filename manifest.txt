@@ -1,5 +1,5 @@
-version 2026-12-30 19:24
-notes First version! Up to 4 of you at the bar.\nOne of you hits OPEN THE PUB and sends the code, the rest type it in and hit JOIN.\nHave a drink, then start some shit. If a mate's on the floor, hold E next to him to get him up.\nAdults only. Bugs expected.
+version 2026-12-31 11:31
+notes BIG UPDATE\nPress K between rounds to look inside ya own head: 160 skills growing on your brain. Resets every game.\nNew abilities: shoulder charge, ground pound, chunder cannon, fire breath, laser eyes and more.\nGet too powerful and the army turns up. Trucks, a chopper and a tank.\nFour nights to pick from, Workday Arvo (easy) to Footy Grand Final Night (brutal).\nWalls and windows break. Tradies in Hiluxes, bikies on bikes, the fuzz and more new blokes.\nLook at a tap and press E to order. E on someone who's down and nearly out finishes them.\nNothing kicks off until one of you hurts someone or gives them too much lip.\nFixed the camera zooming in when you sober up.\nEveryone needs this update to play together. Adults only. Bugs expected.
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Poob Brawl.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
