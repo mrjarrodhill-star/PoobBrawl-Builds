@@ -1,25 +1,25 @@
-version 2027-01-01 16:12
-notes NEW: HillzyMate opening, a whole little film before the game starts\nNEW: Fight music. The jukebox in the pub picks the songs, and everyone hears the same one\nNEW: Your brain is the skill map. Wake up cells along the creases\nNEW: A proper phone: Dik Dok, camera, settings, and DICKHEADS, a list of every enemy and boss\nNEW: Main Street. Shops you can walk into, Queenslander houses, traffic, footpaths full of people, paddocks past town\nNEW: New bosses, themed rounds, cop cars, utes, bikies and the army\nNEW: Crouch, sliding, shoulder charges, limb grabs and better parries\nNEW: Sit back down at the bar to go back to the lobby before the fight starts\nBETTER: You walk through stools on the floor instead of bobbing over them\nBETTER: Car wheels turn, utes and cop cars fall apart, and a few upside-down bits of the park are the right way up
+version 2027-01-01 19:12
+notes FIXED: A crash when the game loaded into the pub after the opening\nFIXED: The sunset sky, neon signs, tellies and lamps actually glow now. They were missing from every version before this\nNEW: Title screen. POOB BRAWL in the sky over the pub, press space and swoop in the front door\nNEW: The lobby menu slides in when you get to the bar\nBETTER: Background music starts at 25% volume. Change it on your phone or the bar menu
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Poob Brawl.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F a8551dced7bd1e63af2d097cc380a21056e91efb 25 Poob Brawl_Data/app.info
-F 21684d7bb8c1b7cfe4437bdf86b93da6b041246c 156 Poob Brawl_Data/boot.config
-F 1f6bf4c8923f4d1c81fba91665b8f77c2e96f658 266548 Poob Brawl_Data/globalgamemanagers
-F db24e46cb0d5c5c71126f3e200326ba799954639 1135512 Poob Brawl_Data/globalgamemanagers.assets
+F c8e4e2898adfe53a52b8c768da8fc5e3143c671e 156 Poob Brawl_Data/boot.config
+F 89d9c0f036601df602cfaf768eac63d49fba1559 266692 Poob Brawl_Data/globalgamemanagers
+F 722a558ae5c01815abcdd287a1439e187e5c1b65 1099544 Poob Brawl_Data/globalgamemanagers.assets
 F bba58aeb4e2c4d53d7c86599902894a1800c24f0 5716192 Poob Brawl_Data/globalgamemanagers.assets.resS
-F 20c99fd834f1b74b2f8f04fe4584ba295770b1c5 1144 Poob Brawl_Data/level0
-F a2dfaf02f6bae2e64c530561e3b2f61b7b93ade9 472344 Poob Brawl_Data/resources.assets
+F 37dd304b87df69d0b730f75e2dab1fab43a18f9f 1144 Poob Brawl_Data/level0
+F f73e73f2b5b26482afdb6a4586ea7df580f5f49f 512584 Poob Brawl_Data/resources.assets
 F d3ee7a422982978fc9305bbe9498ad7c2a1264ee 7232 Poob Brawl_Data/resources.assets.resS
 F a6723cc1dc9cce10dd69400947492c43c52781b8 8059840 Poob Brawl_Data/resources.resource
-F 677cada0ba1c50511d8d73b367d87c0fbe1f6dd1 11022 Poob Brawl_Data/RuntimeInitializeOnLoads.json
+F de7572dee31a102549b601cb5419cac91e8025e5 11276 Poob Brawl_Data/RuntimeInitializeOnLoads.json
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Poob Brawl_Data/ScriptingAssemblies.json
-F 9826474820a7a8bbe1b20bb728c48eff773d0ced 7920 Poob Brawl_Data/sharedassets0.assets
+F 5351b1e73c384a3a74ce08c5d9d342b4839a8a37 7920 Poob Brawl_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Poob Brawl_Data/sharedassets0.assets.resS
 F c3978c844bcce10b19dad9b3eb938175e4c0c8f3 7828912 MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll
 F bff0e639fc5770742a31580250a2921ecd0a6c3d 611248 MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll
-F e1a0a26bb9c83477875096af270d72d5a80ea994 1530368 Poob Brawl_Data/Managed/Assembly-CSharp.dll
+F d743fecb69556e99b3398fe5bbc1b5ff46a9756c 1541632 Poob Brawl_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Poob Brawl_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Poob Brawl_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Poob Brawl_Data/Managed/netstandard.dll
