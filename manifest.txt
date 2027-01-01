@@ -1,24 +1,25 @@
-version 2026-12-31 11:36
-notes BIG UPDATE\nPress K between rounds to look inside ya own head: 160 skills growing on your brain. Resets every game.\nNew abilities: shoulder charge, ground pound, chunder cannon, fire breath, laser eyes and more.\nGet too powerful and the army turns up. Trucks, a chopper and a tank.\nFour nights to pick from, Workday Arvo (easy) to Footy Grand Final Night (brutal).\nWalls and windows break. Tradies in Hiluxes, bikies on bikes, the fuzz and more new blokes.\nLook at a tap and press E to order. E on someone who's down and nearly out finishes them.\nNothing kicks off until one of you hurts someone or gives them too much lip.\nFixed the camera zooming in when you sober up.\nEveryone needs this update to play together. Adults only. Bugs expected.
+version 2027-01-01 16:12
+notes NEW: HillzyMate opening, a whole little film before the game starts\nNEW: Fight music. The jukebox in the pub picks the songs, and everyone hears the same one\nNEW: Your brain is the skill map. Wake up cells along the creases\nNEW: A proper phone: Dik Dok, camera, settings, and DICKHEADS, a list of every enemy and boss\nNEW: Main Street. Shops you can walk into, Queenslander houses, traffic, footpaths full of people, paddocks past town\nNEW: New bosses, themed rounds, cop cars, utes, bikies and the army\nNEW: Crouch, sliding, shoulder charges, limb grabs and better parries\nNEW: Sit back down at the bar to go back to the lobby before the fight starts\nBETTER: You walk through stools on the floor instead of bobbing over them\nBETTER: Car wheels turn, utes and cop cars fall apart, and a few upside-down bits of the park are the right way up
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Poob Brawl.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F a8551dced7bd1e63af2d097cc380a21056e91efb 25 Poob Brawl_Data/app.info
-F ef959a281de393e53f228e2b71bc20106becf351 156 Poob Brawl_Data/boot.config
-F 31cbc2c596f2e02863974971123644a8b4590653 264516 Poob Brawl_Data/globalgamemanagers
-F 46d25b2875699685a4f43d3b3c5766fb64cb5ae3 1133272 Poob Brawl_Data/globalgamemanagers.assets
+F 21684d7bb8c1b7cfe4437bdf86b93da6b041246c 156 Poob Brawl_Data/boot.config
+F 1f6bf4c8923f4d1c81fba91665b8f77c2e96f658 266548 Poob Brawl_Data/globalgamemanagers
+F db24e46cb0d5c5c71126f3e200326ba799954639 1135512 Poob Brawl_Data/globalgamemanagers.assets
 F bba58aeb4e2c4d53d7c86599902894a1800c24f0 5716192 Poob Brawl_Data/globalgamemanagers.assets.resS
-F dafe008ab88d92b6b7dfac2e519c42fc9c97801e 1144 Poob Brawl_Data/level0
-F 06ee54cfe40f62d5b2da1c2f7668dc65d8d03504 449688 Poob Brawl_Data/resources.assets
+F 20c99fd834f1b74b2f8f04fe4584ba295770b1c5 1144 Poob Brawl_Data/level0
+F a2dfaf02f6bae2e64c530561e3b2f61b7b93ade9 472344 Poob Brawl_Data/resources.assets
 F d3ee7a422982978fc9305bbe9498ad7c2a1264ee 7232 Poob Brawl_Data/resources.assets.resS
-F 906679e87b006dc978826f0a8abe318200a56835 10894 Poob Brawl_Data/RuntimeInitializeOnLoads.json
+F a6723cc1dc9cce10dd69400947492c43c52781b8 8059840 Poob Brawl_Data/resources.resource
+F 677cada0ba1c50511d8d73b367d87c0fbe1f6dd1 11022 Poob Brawl_Data/RuntimeInitializeOnLoads.json
 F 8cacbd290eed10228806aea922d3d948a22e7d68 5264 Poob Brawl_Data/ScriptingAssemblies.json
-F 593824e8985d6c408cf6bac5d0fde5fdcce27bbe 7920 Poob Brawl_Data/sharedassets0.assets
+F 9826474820a7a8bbe1b20bb728c48eff773d0ced 7920 Poob Brawl_Data/sharedassets0.assets
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Poob Brawl_Data/sharedassets0.assets.resS
 F c3978c844bcce10b19dad9b3eb938175e4c0c8f3 7828912 MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll
 F bff0e639fc5770742a31580250a2921ecd0a6c3d 611248 MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll
-F 778552514ae58a9eb65395be40566c56558774f8 767488 Poob Brawl_Data/Managed/Assembly-CSharp.dll
+F e1a0a26bb9c83477875096af270d72d5a80ea994 1530368 Poob Brawl_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Poob Brawl_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Poob Brawl_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Poob Brawl_Data/Managed/netstandard.dll
