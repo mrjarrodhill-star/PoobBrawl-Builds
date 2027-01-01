@@ -1,11 +1,11 @@
-version 2027-01-01 19:12
-notes FIXED: A crash when the game loaded into the pub after the opening\nFIXED: The sunset sky, neon signs, tellies and lamps actually glow now. They were missing from every version before this\nNEW: Title screen. POOB BRAWL in the sky over the pub, press space and swoop in the front door\nNEW: The lobby menu slides in when you get to the bar\nBETTER: Background music starts at 25% volume. Change it on your phone or the bar menu
+version 2027-01-01 22:56
+notes NEW: Kiddy corner in the back of the bistro. Press E before the first fight for kid friendly mode: juice, water guns, confetti and no lost limbs\nNEW: Point (taunt 1) just past someone's shoulder and he might turn around to look. Then king hit him\nNEW: Everyone has to ready up before the host can start the night\nNEW: Merv levels up every round, and fights like Another Alcoholic once he's had enough\nBETTER: A lot more XP for every knockout\nBETTER: Long rounds have fewer people in them, but smarter and tougher ones\nBETTER: Merv only gives you a strike when you actually have a go at him, and he takes more annoying\nBETTER: Pissing is one steady stream now\nFIXED: Big lag when a lot of walls were smashed\nFIXED: People getting stuck at holes in walls, on the stairs and in front of cars\nFIXED: Traffic piling up. Cars go around things now\nFIXED: Getting stuck holding onto someone and not being able to let go
 F daf46573b5925d0fc77c260cc775300851dab8c6 667648 Poob Brawl.exe
 F f5c88e90d5b5c40bb64d4e1cb99c56a9830a7d00 1609648 UnityCrashHandler64.exe
 F 650fe38830a400c284693834d04e0d410e7ab267 35757992 UnityPlayer.dll
 F 3a0166a642e2ad153a4a226a1659d8db389bb7b3 4725304 D3D12/D3D12Core.dll
 F a8551dced7bd1e63af2d097cc380a21056e91efb 25 Poob Brawl_Data/app.info
-F c8e4e2898adfe53a52b8c768da8fc5e3143c671e 156 Poob Brawl_Data/boot.config
+F e6482698edf440283fd11597df8383defc3bc072 156 Poob Brawl_Data/boot.config
 F 89d9c0f036601df602cfaf768eac63d49fba1559 266692 Poob Brawl_Data/globalgamemanagers
 F 722a558ae5c01815abcdd287a1439e187e5c1b65 1099544 Poob Brawl_Data/globalgamemanagers.assets
 F bba58aeb4e2c4d53d7c86599902894a1800c24f0 5716192 Poob Brawl_Data/globalgamemanagers.assets.resS
@@ -19,7 +19,7 @@ F 5351b1e73c384a3a74ce08c5d9d342b4839a8a37 7920 Poob Brawl_Data/sharedassets0.as
 F 84d803ccf083a3b0ad883fbea814c2c1578d8d19 524288 Poob Brawl_Data/sharedassets0.assets.resS
 F c3978c844bcce10b19dad9b3eb938175e4c0c8f3 7828912 MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll
 F bff0e639fc5770742a31580250a2921ecd0a6c3d 611248 MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll
-F d743fecb69556e99b3398fe5bbc1b5ff46a9756c 1541632 Poob Brawl_Data/Managed/Assembly-CSharp.dll
+F 2ffe337bb292d55e10ee7359844e1b77cf1c68b4 1598464 Poob Brawl_Data/Managed/Assembly-CSharp.dll
 F 64ff94a52517dd7b50f70796b6effc268e929aa7 241152 Poob Brawl_Data/Managed/Mono.Security.dll
 F 8258173a7ed16340dc03d995a3a406ca97139f06 4632064 Poob Brawl_Data/Managed/mscorlib.dll
 F 12f381af5ae561426a0fbd38fdbc6af400b1fab9 90112 Poob Brawl_Data/Managed/netstandard.dll
